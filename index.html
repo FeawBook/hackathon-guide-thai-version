@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>คู่มือ Claude Code ฉบับสมบูรณ์ (ภาษาไทย)</title>
+  <meta name="description" content="คู่มือเรียนรู้ Claude Code, Skills, Hooks, Subagents, MCP, Security และเทคนิคขั้นสูง — แปลและเรียบเรียงจาก Everything Claude Code โดย Affaan Mustafa" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/atom-one-dark.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button id="menu-toggle" class="menu-toggle" aria-label="เปิด/ปิดเมนู">☰</button>
+    <div class="brand">
+      <span class="brand-mark">⚡</span>
+      <span class="brand-text">คู่มือ Claude Code ฉบับสมบูรณ์</span>
+    </div>
+    <div class="topbar-actions">
+      <input id="search" type="search" placeholder="ค้นหาบทเรียน..." aria-label="ค้นหา" />
+      <button id="theme-toggle" class="theme-toggle" aria-label="สลับธีม">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="สารบัญ">
+      <div class="sidebar-inner">
+        <div class="course-meta">
+          <div class="course-title">หลักสูตร</div>
+          <div class="course-sub">เรียนรู้ครบทุกเรื่องของ Claude Code</div>
+        </div>
+        <nav id="toc" class="toc"></nav>
+        <div class="sidebar-footer">
+          <p>แปลและเรียบเรียงจาก <a href="https://github.com/affaan-m/everything-claude-code" target="_blank" rel="noopener">everything-claude-code</a></p>
+          <p>โดย Affaan Mustafa · MIT License</p>
+        </div>
+      </div>
+    </aside>
+
+    <main id="main" class="main">
+      <article id="article" class="article"></article>
+      <nav class="pager">
+        <button id="prev-btn" class="pager-btn">← บทก่อนหน้า</button>
+        <button id="next-btn" class="pager-btn">บทถัดไป →</button>
+      </nav>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
